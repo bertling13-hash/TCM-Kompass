@@ -30,3 +30,10 @@ Medien: Typ, Titel, Pfad, Alternativtext, Urheber, Lizenz, Quellenangabe, Freiga
 4. Zugängliche Videoansicht mit Untertiteln, Transkript und Freigabeprüfung testen.
 5. Automatisierte Tests für Suche, Filter, Favoriten und Medienfreigabe ergänzen.
 6. Ergebnis als Pull Request mit Testprotokoll und offenen Punkten zur Prüfung vorlegen.
+
+## Verbindlicher Medienstandard (Deutsch)
+- Fachabbildungen müssen den beschriebenen Punkt eindeutig identifizieren und eine deutschsprachige Beschriftung sowie eine deutsche Bildbeschreibung enthalten. Deutsches und internationales Kürzel, Pinyin und Schriftzeichen ergänzen.
+- Einheitliche Punktkennzeichnung und Legende; keine erfundenen Punktpositionen. Abbildungen dienen dem theoretischen Lernen, enthalten keine Stichanleitungen, Einstichtiefen oder Selbstbehandlungsschritte.
+- Bildgalerie pro Punkt: mehrere fachlich geprüfte Ansichten; jeder Eintrag benötigt pointId, pointMarked=true, language=de, title, alt, description, credit, license, sourceUrl, reviewedAt, src und status=approved. Die fachliche Freigabe und Lizenzklärung sind vor Eintragung zwingend, die technische Prüfung prüft nur Metadaten.
+- Fehlt ein freigegebenes Bild, den bisherigen Regionsentwurf ausdrücklich als Platzhalter ausweisen. Keine unüberprüften Bilder nachträglich als Fachbilder kennzeichnen.
+- Videos in deutscher Sprache mit deutschen Untertiteln und Transkript, fachliche Freigabe sowie Nutzungsrechte erforderlich. Keine praktischen Nadelanleitungen.
