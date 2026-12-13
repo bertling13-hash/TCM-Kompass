@@ -36,3 +36,6 @@ Allgemeine Sicherheits- und Evidenzinformationen: https://www.nccih.nih.gov/heal
 - Bilder haben eine zugängliche Beschreibung.
 
 Der vollständige Browser-Abnahmetest ist noch ausstehend.
+
+## Aktualisierung 0.1.1 – deutschsprachige Punktbilder
+Die Karten und Steckbriefe unterscheiden ausdrücklich zwischen Regionsplatzhaltern und freigegebenen Punktabbildungen. Die Bildgalerie unterstützt mehrere Bilder je Punkt, eine vergrößerbare Ansicht im neuen Browser-Tab sowie deutsche Bildtexte, Quellenlink, Lizenz und Prüfdatum. Nur Medien mit status=approved, language=de, passender pointId, pointMarked=true und vollständigen erforderlichen Metadaten werden als Punktbild angezeigt. Die Metadatenprüfung ersetzt keine menschliche Prüfung. Alle sechs Beispielpunkte warten noch auf lizenzierte, fachlich geprüfte Fachabbildungen. Videos müssen als deutschsprachig gekennzeichnet sein und deutsche Untertitel aufweisen. Keine Behandlungshinweise.
