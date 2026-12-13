@@ -37,3 +37,6 @@ Medien: Typ, Titel, Pfad, Alternativtext, Urheber, Lizenz, Quellenangabe, Freiga
 - Bildgalerie pro Punkt: mehrere fachlich geprüfte Ansichten; jeder Eintrag benötigt pointId, pointMarked=true, language=de, title, alt, description, credit, license, sourceUrl, reviewedAt, src und status=approved. Die fachliche Freigabe und Lizenzklärung sind vor Eintragung zwingend, die technische Prüfung prüft nur Metadaten.
 - Fehlt ein freigegebenes Bild, den bisherigen Regionsentwurf ausdrücklich als Platzhalter ausweisen. Keine unüberprüften Bilder nachträglich als Fachbilder kennzeichnen.
 - Videos in deutscher Sprache mit deutschen Untertiteln und Transkript, fachliche Freigabe sowie Nutzungsrechte erforderlich. Keine praktischen Nadelanleitungen.
+
+## Verbindliches Ausgabeformat
+Bei jedem Entwicklungsschritt eine eigenständige dynamische HTML5-Datei als direkt herunterladbaren, lokal im Browser nutzbaren Prototyp bereitstellen. Deutschsprachig, responsive, mit eingebettetem CSS und JavaScript; möglichst offline nutzbar. Externe Medien und deren Verfügbarkeit transparent kennzeichnen. Versionsnummer und Teststatus dokumentieren. PDF oder Screenshots sind kein Ersatz für die interaktive HTML-Datei.
