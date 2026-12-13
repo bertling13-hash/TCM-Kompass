@@ -39,3 +39,9 @@ Der vollständige Browser-Abnahmetest ist noch ausstehend.
 
 ## Aktualisierung 0.1.1 – deutschsprachige Punktbilder
 Die Karten und Steckbriefe unterscheiden ausdrücklich zwischen Regionsplatzhaltern und freigegebenen Punktabbildungen. Die Bildgalerie unterstützt mehrere Bilder je Punkt, eine vergrößerbare Ansicht im neuen Browser-Tab sowie deutsche Bildtexte, Quellenlink, Lizenz und Prüfdatum. Nur Medien mit status=approved, language=de, passender pointId, pointMarked=true und vollständigen erforderlichen Metadaten werden als Punktbild angezeigt. Die Metadatenprüfung ersetzt keine menschliche Prüfung. Alle sechs Beispielpunkte warten noch auf lizenzierte, fachlich geprüfte Fachabbildungen. Videos müssen als deutschsprachig gekennzeichnet sein und deutsche Untertitel aufweisen. Keine Behandlungshinweise.
+
+
+## Aktualisierung 0.1.2 – Anatomie-Lernbilder
+Die neue Sektion enthält zehn gemeinfreie historische Referenztafeln aus Gray’s Anatomy (Henry Vandyke Carter, Ausgabe 1918), deutsche Bildtitel und Beschreibungen, Originalquellen, Rechtestatus und Filter nach Körperregion. Die Originalbilder werden erst nach Nutzerklick extern geladen; ein Ladefehler wird angezeigt. 14 Offline-Lernkarten wiederholen alle 361 internationalen Kürzel. Das sind keine individuellen anatomischen Punktabbildungen; die vorhandene medizinische Freigabesperre bleibt bestehen. Keine neuen Punktkoordinaten oder Behandlungsanleitungen.
+
+Teststatus: Der separate hochgeladene Beta-4-Prototyp wurde im Chromium-Test mit 10 Referenzen, 14 Gruppen, 361 Kürzeln, Filterung, Ausblenden und simulierten Netzwerkfehlern geprüft. Die GitHub-Fassung basiert auf der älteren 0.1.1 und wurde noch nicht im Browser abgenommen. Ein realer Abruf der Originalbilddateien war in der Testumgebung nicht möglich. Menschliche Fachprüfung und vollständige Einzelpunktbilder bleiben offen.
